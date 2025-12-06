@@ -1,0 +1,43 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "API SISAP - Sistema Integral de Asistencia Personal",
+    "description": "API REST para la gestión de empleados, asistencia con reconocimiento facial, departamentos, cargos y reportes administrativos",
+    "version": "1.0.0",
+    "contact": {
+      "name": "Equipo de Desarrollo SISAP",
+      "email": "soporte@sisap.com"
+    }
+  },
+  "servers": [
+    {
+      "url": "http://localhost:3003",
+      "description": "Servidor de desarrollo"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "BearerAuth": {
+        "type": "http",
+        "scheme": "bearer",
+        "bearerFormat": "JWT",
+        "description": "Token JWT obtenido al hacer login"
+      }
+    }
+  },
+  "tags": [
+    { "name": "Autenticación", "description": "Endpoints de login, registro y recuperación de contraseña" },
+    { "name": "Usuarios", "description": "Gestión de usuarios del sistema" },
+    { "name": "Empleados", "description": "Gestión de empleados" },
+    { "name": "Reconocimiento Facial", "description": "Registro de rostros y marcaje de asistencia facial" },
+    { "name": "Registros de Asistencia", "description": "Consulta de registros y estadísticas de asistencia" },
+    { "name": "Departamentos", "description": "Gestión de departamentos" },
+    { "name": "Cargos", "description": "Gestión de cargos" },
+    { "name": "Países", "description": "Gestión de países y zonas horarias" },
+    { "name": "Lugares de Trabajo", "description": "Gestión de ubicaciones físicas" },
+    { "name": "Modalidades de Trabajo", "description": "Gestión de modalidades (Presencial, Remoto, Híbrido)" },
+    { "name": "Administración", "description": "Dashboard y reportes administrativos" },
+    { "name": "Registro", "description": "Datos para formularios de registro" }
+  ],
+  "paths": {}
+}
